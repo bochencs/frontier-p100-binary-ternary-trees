@@ -1,0 +1,5 @@
+12 seeds; 633 rays; 200661 unordered pairs
+853 binary product orbits verified by integer identities
+55269 ternary representatives tested before output reduction
+1338 additional ternary orbits verified by integer identities
+PASS: minimum normalized Wigner entry >= -1/6; Strange fidelity <= 3/4
